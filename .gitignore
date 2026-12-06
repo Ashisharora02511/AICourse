@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+**/env/
+
+# API keys
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Keep example environment file
+!.env.example
+
+# IDE
+.vscode/
+
+# Cache
+.pytest_cache/

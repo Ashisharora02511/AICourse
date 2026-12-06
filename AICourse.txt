@@ -1,0 +1,66 @@
+-- uv init day0-
+-- uv venv --python 3.11
+-- .\venv\Scripts\Activate
+ 
+
+-- LLM Call: 
+  - first llm call what we required.
+  - API_Key of our model
+  - make a client regisger our selef as client.
+  - now we ready to ask our quesation and make a call
+  - choose a model to get  the response .exact name of model
+  - next we need a message we make messages
+    -  first in message role
+	    -  role have three type: USER,ASSISTANCE,SYSTEM.
+		- another is content quesation what are you ask?
+	-  another things need in messages is content
+	- after that we have response 
+	   - choices: its our main answer
+	   - Usage: how many token usage to given response.
+-- SYSTEM Role and Temperature
+  - so here we given a particular role to the system and manage a relationship.
+  - System: we give this role to get the apropriate role response acording to our role.
+  - Temperature:now we get the answer according personality we have form of temperature like 0,1,2
+     -  0 Temperature: meanse give the safe answer and predication normal
+	 -  1 Temperature: given more creative answer thinking more for give answer
+	 -  2 Temperature: another level of thinking more createive 
+-- Tokens:
+    - common reusable words.
+	- so llm is a computer understand things only 0 and 1 so if we create 0 and  of all char its very large number not a good approch
+	- that why they though given a number to the word using dicitonary
+	- so it divide your chat to token to understand the meaning and they have their common word to understand the meaning its divide into token.
+-- Stucture Output Pydantic /JSON
+   - create a sysytem role to get the response into json and get json
+-- create a mini project on resume extactor
+   - part 1: create a schema on job description as text upload
+   - part 2: resume schema inside this class create from expernices
+             - class of resume that create a ful of resume schema use also expernices class
+   - part 3: create a resume reader that read the resume.from pdf and document 
+              - create read resume method take path as input based on pdf and document call the function.this will return a single string from your resume
+	- part 4: start reading resume we get the json object final resume passed job and parsed resume
+	          - we get the resul .resukt have score and  details
+-- Prompt Engineering:
+    - so we write the prompt in 6 steps so its good prompt
+	  -  1. ROLE, 2. TASK,3.Constaints,4.Output Format 5.Zero/One Shot 6. Fall Back
+      - 1. ROLE:
+                - we tell the llm how to behave like system or user as we done in past.
+                -  role should be domain related and responsbility related.
+      - 2. TASK:
+	            - What you goona do so we tell llm what he gonna do .
+                - classification of issue like what to do like. return problem or devlivery realted issue.	
+      - 3. Constaints: 
+                -  Provide a Boundary to LLM. 
+                -  LLm handle only these issue biing, devlivery,and return not other than that.	
+      - 4. Output Format:
+                     - like we tell the format of output 
+                     -  e.g i want only one word answer not more than that no puncation and not any extra things.
+      - 5 One/Zero Shot/Few Shots:
+                        - if are given one example what to or how to do 
+                        - if not given any example than its zero shot.
+	  - 6 FallBack :
+	               - if any unrelated issue which doesnot fit ant catgeory than fallback method must run.
+-- ReAct: Reasoning + Action
+		- so for information we need to call the rest api and use the tool 
+		- for different -2 requirements tools depend so for which information which tool required we use ReAct to decide that.
+		
+						
