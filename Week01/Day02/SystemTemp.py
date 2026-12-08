@@ -37,5 +37,5 @@ message={
          }
 messages=[message_system,message]
 # temperature is by default zero meaning safe 
-response=client.chat.completions.create(model=model,messages=messages,temperature=2)
+response=client.chat.completions.create(model=model,messages=messages,temperature=1)
 print(response.choices[0].message.content)
